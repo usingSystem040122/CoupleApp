@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"> <item
+    android:id="@+id/nav_timeline"
+    android:icon="@android:drawable/ic_menu_today"
+    android:title="TIMELINE" />
+
+    <item
+        android:id="@+id/navigation_letters"
+        android:icon="@android:drawable/ic_menu_edit"
+        android:title="Letters" />
+
+    <item
+        android:id="@+id/navigation_memories"
+        android:icon="@android:drawable/ic_menu_gallery"
+        android:title="Memories" />
+
+    <item
+        android:id="@+id/action_logout"
+        android:icon="@android:drawable/ic_lock_power_off"
+        android:title="Logout Account"
+        app:showAsAction="never" />
+</menu>
